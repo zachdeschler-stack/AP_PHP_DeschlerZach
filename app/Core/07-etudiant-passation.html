@@ -1,0 +1,77 @@
+
+
+<!-- ==========================================================================
+     FICHIER 7 / 11 : 07-etudiant-passation.html
+     Passation d'épreuve : mode examen sans distraction, minuteur et questions
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passation de QCM - Espace Étudiant</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body style="background-color:var(--color-surface-white);">
+
+  <!-- SECTION 1 : BARRE DE CONTRÔLE D'EXAMEN MINIMALISTE -->
+  <header style="padding:1rem 2rem; border-bottom:1px solid var(--color-border-subtle); display:flex; justify-content:space-between; align-items:center;">
+    <div>
+      <h1 style="font-size:1rem; font-weight:600;">Évaluation : SQL Avancé & Optimisation</h1>
+      <span style="font-size:0.75rem; color:var(--color-text-muted);">Question 3 sur 15</span>
+    </div>
+    <!-- MINUTEUR SYNCHRONISÉ -->
+    <div style="background-color:var(--color-surface-subtle); padding:0.5rem 1rem; border-radius:var(--radius-md); font-weight:700; color:var(--color-primary); font-family:var(--font-mono);">
+      Temps restant : 24:18
+    </div>
+  </header>
+
+  <!-- SECTION 2 : ZONE D'ÉVALUATION ET PROPOSITIONS INTERACTIVES -->
+  <main style="max-width:800px; margin:3rem auto; padding:0 1.5rem;">
+    
+    <!-- ÉNONCÉ CENTRAL -->
+    <article style="margin-bottom:2.5rem;">
+      <h2 style="font-size:1.35rem; font-weight:600; line-height:1.4;">
+        Quelle clause SQL permet de filtrer les résultats d'un regroupement produit par une clause <code style="font-family:var(--font-mono); background:#f1f5f9; padding:2px 6px; border-radius:4px;">GROUP BY</code> ?
+      </h2>
+    </article>
+
+    <!-- LISTE DES OPTIONS CLIQUABLES -->
+    <div style="display:flex; flex-direction:column; gap:0.75rem;">
+      
+      <label class="card" style="display:flex; align-items:center; gap:1rem; cursor:pointer;">
+        <input type="radio" name="qcm_answer" value="WHERE">
+        <div>
+          <span style="font-weight:600;">A. WHERE</span>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted);">Filtre les enregistrements avant tout regroupement</p>
+        </div>
+      </label>
+
+      <label class="card" style="display:flex; align-items:center; gap:1rem; cursor:pointer; border-color:var(--color-primary); background-color:var(--color-primary-light);">
+        <input type="radio" name="qcm_answer" value="HAVING" checked>
+        <div>
+          <span style="font-weight:600; color:var(--color-primary);">B. HAVING</span>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted);">S'applique directement aux agrégats post-GROUP BY</p>
+        </div>
+      </label>
+
+      <label class="card" style="display:flex; align-items:center; gap:1rem; cursor:pointer;">
+        <input type="radio" name="qcm_answer" value="ORDER BY">
+        <div>
+          <span style="font-weight:600;">C. ORDER BY</span>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted);">Trie le jeu de données final</p>
+        </div>
+      </label>
+
+    </div>
+
+    <!-- COMMANDES DE NAVIGATION D'ÉPREUVE -->
+    <footer style="margin-top:3rem; display:flex; justify-content:space-between; align-items:center;">
+      <button class="btn btn-secondary">← Question précédente</button>
+      <button class="btn btn-primary">Question suivante →</button>
+    </footer>
+
+  </main>
+
+</body>
+</html>

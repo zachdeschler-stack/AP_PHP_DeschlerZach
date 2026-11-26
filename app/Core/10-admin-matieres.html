@@ -1,0 +1,145 @@
+
+<!-- ==========================================================================
+     FICHIER 10 / 11 : 10-admin-matieres.html
+     Matières & Référentiels : coefficients, unités d'enseignement et banques
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace Administrateur - Matières & Référentiels</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : NAVIGATION ADMINISTRATIVE -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="08-admin-classes-utilisateurs.html" class="nav-link">Utilisateurs</a>
+        <a href="09-admin-classes-groupes.html" class="nav-link">Classes & Groupes</a>
+        <a href="10-admin-matieres.html" class="nav-link active">Matières</a>
+        <a href="11-admin-parametres.html" class="nav-link">Paramètres</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle" style="background:#e0f2fe; color:#0369a1;">AD</div>
+        <span style="font-size:0.875rem; font-weight:600;">Admin Établissement</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : GESTION DES MATIÈRES PÉDAGOGIQUES -->
+    <main class="page-main-container">
+
+      <!-- BANDEAU TITRE -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+          <h1 style="font-size:1.75rem; font-weight:700;">Matières & Référentiels</h1>
+          <p style="color:var(--color-text-muted);">Gérez les unités d'enseignement, coefficients et banques associées</p>
+        </div>
+        <div style="display:flex; gap:0.75rem;">
+          <button class="btn btn-secondary">Exporter la maquette</button>
+          <button class="btn btn-primary">+ Nouvelle matière</button>
+        </div>
+      </div>
+
+      <!-- KPI MATIÈRES -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-title">Matières Enregistrées</span>
+          <p class="kpi-value">18 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">homologuées</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Banque globale</span>
+          <p class="kpi-value">1 420 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">questions</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Intervenants & Référents</span>
+          <p class="kpi-value">24 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">assignés</span></p>
+        </div>
+      </section>
+
+      <!-- GRILLE DES MATIÈRES -->
+      <section class="cards-grid-3">
+
+        <!-- CARTE MATIÈRE 1 -->
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; margin-bottom:0.75rem;">
+            <span class="badge badge-info">#INFO-201</span>
+            <span class="badge badge-success">Actif</span>
+          </div>
+          <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:0.25rem;">Bases de Données & SQL</h3>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">Dép. Informatique & Développement</p>
+          
+          <div style="display:flex; justify-content:space-between; padding:0.75rem 0; border-top:1px solid var(--color-border-subtle); border-bottom:1px solid var(--color-border-subtle); margin-bottom:1rem; font-size:0.875rem;">
+            <span><strong>142</strong> Questions</span>
+            <span><strong>6</strong> QCM</span>
+            <span>Coeff. <strong>3</strong></span>
+          </div>
+
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">
+            Référent : <strong>Prof. Thomas Martin</strong>
+          </p>
+
+          <button class="btn btn-secondary" style="width:100%;">Configurer la matière →</button>
+        </article>
+
+        <!-- CARTE MATIÈRE 2 -->
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; margin-bottom:0.75rem;">
+            <span class="badge badge-info">#INFO-102</span>
+            <span class="badge badge-success">Actif</span>
+          </div>
+          <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:0.25rem;">Algorithmique & Structures</h3>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">Dép. Informatique & Développement</p>
+          
+          <div style="display:flex; justify-content:space-between; padding:0.75rem 0; border-top:1px solid var(--color-border-subtle); border-bottom:1px solid var(--color-border-subtle); margin-bottom:1rem; font-size:0.875rem;">
+            <span><strong>210</strong> Questions</span>
+            <span><strong>8</strong> QCM</span>
+            <span>Coeff. <strong>4</strong></span>
+          </div>
+
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">
+            Référent : <strong>Marc Delaunay</strong>
+          </p>
+
+          <button class="btn btn-secondary" style="width:100%;">Configurer la matière →</button>
+        </article>
+
+        <!-- CARTE MATIÈRE 3 -->
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; margin-bottom:0.75rem;">
+            <span class="badge badge-info">#SYS-301</span>
+            <span class="badge badge-success">Actif</span>
+          </div>
+          <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:0.25rem;">Admin Systèmes & Réseaux</h3>
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">Dép. Systèmes & Infrastructure</p>
+          
+          <div style="display:flex; justify-content:space-between; padding:0.75rem 0; border-top:1px solid var(--color-border-subtle); border-bottom:1px solid var(--color-border-subtle); margin-bottom:1rem; font-size:0.875rem;">
+            <span><strong>95</strong> Questions</span>
+            <span><strong>5</strong> QCM</span>
+            <span>Coeff. <strong>3</strong></span>
+          </div>
+
+          <p style="font-size:0.8125rem; color:var(--color-text-muted); margin-bottom:1rem;">
+            Référent : <strong>Prof. Claire Moreau</strong>
+          </p>
+
+          <button class="btn btn-secondary" style="width:100%;">Configurer la matière →</button>
+        </article>
+
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>

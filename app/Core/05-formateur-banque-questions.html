@@ -1,0 +1,115 @@
+<!-- ==========================================================================
+     FICHIER 5 / 11 : 05-formateur-banque-questions.html
+     Banque mutualisée de questions, filtres pédagogiques et réutilisation
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banque de questions - Espace Formateur</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : NAVIGATION FORMATEUR -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="02-formateur-dashboard.html" class="nav-link">Mes QCM</a>
+        <a href="04-formateur-resultats.html" class="nav-link">Résultats & Suivi</a>
+        <a href="05-formateur-banque-questions.html" class="nav-link active">Banque de questions</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle">TM</div>
+        <span style="font-size:0.875rem; font-weight:600;">Prof. Thomas Martin</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : CATALOGUE ET RECHERCHE DE QUESTIONS -->
+    <main class="page-main-container">
+
+      <!-- BANDEAU TITRE & IMPORT -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+          <h1 style="font-size:1.75rem; font-weight:700;">Banque de questions</h1>
+          <p style="color:var(--color-text-muted);">Explorez, organisez et réutilisez les questions d'évaluation</p>
+        </div>
+        <div style="display:flex; gap:0.75rem;">
+          <button class="btn btn-secondary">Importer (GIFT/QTI)</button>
+          <button class="btn btn-primary">+ Nouvelle question</button>
+        </div>
+      </div>
+
+      <!-- KPI BANQUE -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-title">Questions Disponibles</span>
+          <p class="kpi-value">348</p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Matières Couvertes</span>
+          <p class="kpi-value">4 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">unités d'enseignement</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Taux de réussite moyen</span>
+          <p class="kpi-value" style="color:var(--color-success);">68,4%</p>
+        </div>
+      </section>
+
+      <!-- FILTRES PAR ONGLET -->
+      <div class="filter-tabs">
+        <button class="filter-tab active">Toutes les matières (348)</button>
+        <button class="filter-tab">Bases de Données & SQL (142)</button>
+        <button class="filter-tab">Algorithmique & Structures (98)</button>
+        <button class="filter-tab">Systèmes & Réseaux (64)</button>
+      </div>
+
+      <!-- LISTE DES QUESTIONS (CARTES INDIVIDUELLES) -->
+      <div style="display:flex; flex-direction:column; gap:1.25rem;">
+        
+        <!-- QUESTION ITEM 1 -->
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <div style="display:flex; gap:0.5rem; align-items:center;">
+              <span class="badge badge-info">#BDD-Q104</span>
+              <span class="badge badge-neutral">Bases de Données & SQL</span>
+              <span class="badge badge-warning">Intermédiaire</span>
+            </div>
+            <span style="font-size:0.75rem; color:var(--color-text-muted);">Utilisée dans 4 QCM</span>
+          </div>
+          
+          <h3 style="font-size:1.05rem; font-weight:600; margin-bottom:1rem;">
+            Quelle clause SQL permet de filtrer les résultats d'un regroupement produit par une clause GROUP BY ?
+          </h3>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; margin-bottom:1rem;">
+            <div style="padding:0.75rem; background:var(--color-surface-subtle); border-radius:var(--radius-md); font-size:0.875rem;">
+              A. WHERE
+            </div>
+            <div style="padding:0.75rem; background:var(--color-success-bg); border:1px solid var(--color-success-border); border-radius:var(--radius-md); font-size:0.875rem; font-weight:600; color:var(--color-success);">
+              B. HAVING (Réponse correcte)
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.8125rem; color:var(--color-text-muted);">
+            <span>Auteur : Prof. Thomas Martin • Taux de succès : 84%</span>
+            <button class="btn btn-secondary btn-sm">+ Ajouter à un QCM</button>
+          </div>
+        </article>
+
+      </div>
+
+    </main>
+
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!-- ==========================================================================
+     FICHIER 3 / 11 : 03-formateur-editeur.html
+     Éditeur de QCM : création, barème, questionnement et propositions
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éditeur de QCM - Clarity QCM</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : BARRE D'OUTILS ET ENREGISTREMENT -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <a href="02-formateur-dashboard.html" style="color:var(--color-text-muted); font-size:0.875rem; font-weight:500;">
+          ← Retour aux QCM
+        </a>
+      </div>
+      <div style="font-weight:600; font-size:1rem;">Édition : QCM Algorithmique & Arbres</div>
+      <div style="display:flex; gap:0.75rem;">
+        <button class="btn btn-secondary">Aperçu candidat</button>
+        <button class="btn btn-primary">Publier l'épreuve</button>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : FORMULAIRE D'ÉDITION DU QUESTIONNAIRE -->
+    <main style="max-width:960px; margin:2rem auto; width:100%; padding:0 1.5rem;">
+
+      <!-- SOUS-SECTION 2.1 : CONFIGURATION GÉNÉRALE DU TEST -->
+      <section class="card" style="margin-bottom:1.5rem;">
+        <h2 style="font-size:1.125rem; font-weight:600; margin-bottom:1rem;">Paramètres généraux</h2>
+        <div style="display:grid; grid-template-columns:2fr 1fr; gap:1rem;">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label">Titre de l'évaluation</label>
+            <input type="text" class="form-input" value="Bases de l'Algorithmique et structures arborescentes">
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label">Durée allouée (minutes)</label>
+            <input type="number" class="form-input" value="45">
+          </div>
+        </div>
+      </section>
+
+      <!-- SOUS-SECTION 2.2 : BLOC DE QUESTION TYPE QCU -->
+      <section class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+          <span style="font-weight:700; color:var(--color-primary);">Question 1</span>
+          <span class="badge badge-info">Choix Unique (QCU)</span>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Énoncé de la question</label>
+          <textarea class="form-textarea" rows="3">Dans le pire des cas, quelle est la complexité temporelle du Quicksort ?</textarea>
+        </div>
+
+        <!-- LISTE DES PROPOSITIONS -->
+        <label class="form-label">Propositions de réponses</label>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <input type="radio" name="q1" checked>
+            <input type="text" class="form-input" value="O(n²)">
+            <span class="badge badge-success">Correcte</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <input type="radio" name="q1">
+            <input type="text" class="form-input" value="O(n log n)">
+            <span class="badge badge-neutral">Incorrecte</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <input type="radio" name="q1">
+            <input type="text" class="form-input" value="O(log n)">
+            <span class="badge badge-neutral">Incorrecte</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOUS-SECTION 2.3 : BOUTON D'AJOUT -->
+      <div style="text-align:center;">
+        <button class="btn btn-secondary">+ Ajouter une question</button>
+      </div>
+
+    </main>
+
+  </div>
+</body>
+</html>
