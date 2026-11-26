@@ -1,0 +1,108 @@
+<!-- ==========================================================================
+     FICHIER 4 / 11 : 04-formateur-resultats.html
+     Suivi analytique et résultats détaillés d'une session de QCM
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suivi des résultats du QCM - Clarity QCM</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : EN-TÊTE DU FORMATEUR -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="02-formateur-dashboard.html" class="nav-link">Mes QCM</a>
+        <a href="04-formateur-resultats.html" class="nav-link active">Résultats & Suivi</a>
+        <a href="05-formateur-banque-questions.html" class="nav-link">Banque de questions</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle">TM</div>
+        <span style="font-size:0.875rem; font-weight:600;">Prof. Thomas Martin</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : SYNTHÈSE DES NOTES ET ANALYSE DE PROMOTION -->
+    <main class="page-main-container">
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+          <a href="02-formateur-dashboard.html" style="color:var(--color-text-muted); font-size:0.8125rem;">← Retour au tableau de bord</a>
+          <h1 style="font-size:1.75rem; font-weight:700; margin-top:0.25rem;">Résultats : Évaluation SQL Avancé & Indexation</h1>
+          <p style="color:var(--color-text-muted);">Promotion : BTS SIO 2 • 28 inscrits • Épreuve du 12 Mars 2025</p>
+        </div>
+        <button class="btn btn-secondary">Exporter le relevé (CSV)</button>
+      </div>
+
+      <!-- KPI DE LA SESSION -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-title">Taux de participation</span>
+          <p class="kpi-value">24 / 28 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">(85%)</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Moyenne de l'épreuve</span>
+          <p class="kpi-value" style="color:var(--color-primary);">14.2 / 20</p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Note maximale / minimale</span>
+          <p class="kpi-value">19.5 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">/ 08.0</span></p>
+        </div>
+      </section>
+
+      <!-- TABLEAU DES ÉTUDIANTS ET COPIES -->
+      <section class="card">
+        <h2 style="font-size:1.125rem; font-weight:600; margin-bottom:1.25rem;">Détail des copies apprenants</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Étudiant</th>
+              <th>Statut</th>
+              <th>Temps passé</th>
+              <th>Note finale</th>
+              <th style="text-align:right;">Rapport</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight:600;">Lucas Bernard</td>
+              <td><span class="badge badge-success">Terminé</span></td>
+              <td>24 min 12 s</td>
+              <td style="font-weight:700; color:var(--color-success);">16.5 / 20</td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Voir copie</button></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Emma Gauthier</td>
+              <td><span class="badge badge-success">Terminé</span></td>
+              <td>29 min 00 s</td>
+              <td style="font-weight:700; color:var(--color-success);">18.0 / 20</td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Voir copie</button></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Maxime Royer</td>
+              <td><span class="badge badge-warning">En retard</span></td>
+              <td>35 min 00 s</td>
+              <td style="font-weight:700; color:var(--color-warning);">11.0 / 20</td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Voir copie</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>

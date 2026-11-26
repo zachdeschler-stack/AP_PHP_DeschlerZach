@@ -1,0 +1,119 @@
+<!-- ==========================================================================
+     FICHIER 2 / 11 : 02-formateur-dashboard.html
+     Tableau de bord de l'enseignant : QCM actifs, copies et indicateurs clés
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord Formateur - Clarity QCM</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : EN-TÊTE GLOBAL & NAVIGATION FORMATEUR -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="02-formateur-dashboard.html" class="nav-link active">Mes QCM</a>
+        <a href="04-formateur-resultats.html" class="nav-link">Résultats & Suivi</a>
+        <a href="05-formateur-banque-questions.html" class="nav-link">Banque de questions</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle">TM</div>
+        <span style="font-size:0.875rem; font-weight:600;">Prof. Thomas Martin</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : CONTENU PRINCIPAL DE GESTION DES QCM -->
+    <main class="page-main-container">
+
+      <!-- SOUS-SECTION 2.1 : BANDEAU D'ACTION & TITRE -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+          <h1 style="font-size:1.75rem; font-weight:700;">Mes Évaluations & QCM</h1>
+          <p style="color:var(--color-text-muted);">Supervisez vos examens actifs et vos brouillons en cours</p>
+        </div>
+        <a href="03-formateur-editeur.html" class="btn btn-primary">+ Créer un nouveau QCM</a>
+      </div>
+
+      <!-- SOUS-SECTION 2.2 : GRILLE D'INDICATEURS KPI -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-title">QCM Actifs</span>
+          <p class="kpi-value">6 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">en cours</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Copies à corriger</span>
+          <p class="kpi-value">0 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">en attente (Auto)</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Moyenne générale</span>
+          <p class="kpi-value" style="color:var(--color-success);">14.2 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">/ 20</span></p>
+        </div>
+      </section>
+
+      <!-- SOUS-SECTION 2.3 : TABLEAU DES QUESTIONNAIRES RÉCENTS -->
+      <section class="card">
+        <h2 style="font-size:1.125rem; font-weight:600; margin-bottom:1.25rem;">Questionnaires récents</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Intitulé du test</th>
+              <th>Promotion</th>
+              <th>Statut</th>
+              <th>Taux d'achèvement</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight:600;">Évaluation SQL Avancé (Jointures & Index)</td>
+              <td>BTS SIO 2</td>
+              <td><span class="badge badge-success">Actif</span></td>
+              <td>24 / 28 étudiants (85%)</td>
+              <td style="text-align:right;">
+                <a href="04-formateur-resultats.html" class="btn btn-secondary btn-sm">Consulter résultats</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Structures arborescentes & Algorithmes de tri</td>
+              <td>BTS SIO 1</td>
+              <td><span class="badge badge-warning">Clôturé</span></td>
+              <td>32 / 32 étudiants (100%)</td>
+              <td style="text-align:right;">
+                <a href="04-formateur-resultats.html" class="btn btn-secondary btn-sm">Consulter résultats</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Architecture Microservices & Conteneurs</td>
+              <td>LP DAWIN</td>
+              <td><span class="badge badge-neutral">Brouillon</span></td>
+              <td>—</td>
+              <td style="text-align:right;">
+                <a href="03-formateur-editeur.html" class="btn btn-secondary btn-sm">Éditer</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <!-- SECTION 3 : PIED DE PAGE STANDARD -->
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+      <div style="display:flex; gap:1rem;">
+        <a href="#">Aide & Documentation</a>
+        <a href="#">Confidentialité</a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

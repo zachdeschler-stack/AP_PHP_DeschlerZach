@@ -1,0 +1,116 @@
+<!-- ==========================================================================
+     FICHIER 11 / 11 : 11-admin-parametres.html
+     Paramètres globaux : identité établissement, barèmes, sécurité et sauvegardes
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace Administrateur - Paramètres globaux</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : NAVIGATION ADMINISTRATIVE -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="08-admin-classes-utilisateurs.html" class="nav-link">Utilisateurs</a>
+        <a href="09-admin-classes-groupes.html" class="nav-link">Classes & Groupes</a>
+        <a href="10-admin-matieres.html" class="nav-link">Matières</a>
+        <a href="11-admin-parametres.html" class="nav-link active">Paramètres</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle" style="background:#e0f2fe; color:#0369a1;">AD</div>
+        <span style="font-size:0.875rem; font-weight:600;">Admin Établissement</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : CONFIGURATION EN VOLET LATÉRAL & FORMULAIRES -->
+    <main class="page-main-container" style="display:grid; grid-template-columns:260px 1fr; gap:2rem;">
+      
+      <!-- SOUS-SECTION 2.1 : VOLET LATÉRAL DES CATÉGORIES -->
+      <aside>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.25rem;">
+          <li><a href="#" class="nav-link active" style="display:block;">Général & Établissement</a></li>
+          <li><a href="#" class="nav-link" style="display:block;">Règles & Barèmes</a></li>
+          <li><a href="#" class="nav-link" style="display:block;">Sécurité & Intégrité</a></li>
+          <li><a href="#" class="nav-link" style="display:block;">Notifications & Alertes</a></li>
+          <li><a href="#" class="nav-link" style="display:block;">Sauvegardes & Données</a></li>
+        </ul>
+      </aside>
+
+      <!-- SOUS-SECTION 2.2 : FORMULAIRES DE PARAMÉTRAGE -->
+      <section style="display:flex; flex-direction:column; gap:1.5rem;">
+
+        <!-- IDENTITÉ DE L'ÉTABLISSEMENT -->
+        <div class="card">
+          <h2 style="font-size:1.125rem; font-weight:600; margin-bottom:1rem;">Identité de l'Établissement</h2>
+          <div class="form-group">
+            <label class="form-label">Dénomination officielle</label>
+            <input type="text" class="form-input" value="Lycée & Campus Supérieur Victor Hugo (Paris 15e)">
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">Code établissement (UAI / RNE)</label>
+              <input type="text" class="form-input" value="0751234X">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">Année scolaire active</label>
+              <select class="form-select">
+                <option selected>2024–2025 (Semestre 2)</option>
+                <option>2025–2026</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- RÈGLES PÉDAGOGIQUES -->
+        <div class="card">
+          <h2 style="font-size:1.125rem; font-weight:600; margin-bottom:1rem;">Règles & Barèmes par défaut</h2>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div>
+              <p style="font-weight:600; font-size:0.875rem;">Pénalités pour réponses fausses (-0,25 pt)</p>
+              <p style="font-size:0.8125rem; color:var(--color-text-muted);">Décourage les réponses aléatoires</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <p style="font-weight:600; font-size:0.875rem;">Mélange aléatoire des questions et options</p>
+              <p style="font-size:0.8125rem; color:var(--color-text-muted);">Ordre distinct par candidat pour garantir l'équité</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- ACTIONS GLOBALES -->
+        <div style="display:flex; justify-content:flex-end; gap:0.75rem;">
+          <button class="btn btn-secondary">Annuler</button>
+          <button class="btn btn-primary">Enregistrer les paramètres</button>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- SECTION 3 : PIED DE PAGE -->
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>

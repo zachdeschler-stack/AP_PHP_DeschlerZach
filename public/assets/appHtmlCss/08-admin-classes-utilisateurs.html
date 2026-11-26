@@ -1,0 +1,96 @@
+<!-- ==========================================================================
+     FICHIER 8 / 11 : 08-admin-classes-utilisateurs.html
+     Gestion administrative : liste des utilisateurs, enseignants et étudiants
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace Administrateur - Gestion des classes et utilisateurs</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : NAVIGATION ADMINISTRATIVE -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="08-admin-classes-utilisateurs.html" class="nav-link active">Utilisateurs</a>
+        <a href="09-admin-classes-groupes.html" class="nav-link">Classes & Groupes</a>
+        <a href="10-admin-matieres.html" class="nav-link">Matières</a>
+        <a href="11-admin-parametres.html" class="nav-link">Paramètres</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle" style="background:#e0f2fe; color:#0369a1;">AD</div>
+        <span style="font-size:0.875rem; font-weight:600;">Admin Établissement</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : GESTION DES COMPTES UTILISATEURS -->
+    <main class="page-main-container">
+
+      <!-- BANDEAU TITRE & ACTIONS -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+          <h1 style="font-size:1.75rem; font-weight:700;">Gestion des classes & utilisateurs</h1>
+          <p style="color:var(--color-text-muted);">Administrez les comptes formateurs, apprenants et les cohortes</p>
+        </div>
+        <div style="display:flex; gap:0.75rem;">
+          <button class="btn btn-secondary">Importer CSV</button>
+          <button class="btn btn-primary">+ Nouvel utilisateur</button>
+        </div>
+      </div>
+
+      <!-- TABLEAU DES UTILISATEURS -->
+      <section class="card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Utilisateur</th>
+              <th>Rôle</th>
+              <th>Affectation / Cohorte</th>
+              <th>Statut</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight:600;">Prof. Thomas Martin</td>
+              <td><span class="badge badge-info">Formateur</span></td>
+              <td>BTS SIO 1, BTS SIO 2, LP DAWIN</td>
+              <td><span class="badge badge-success">Actif</span></td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Modifier</button></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Lucas Bernard</td>
+              <td><span class="badge badge-neutral">Étudiant</span></td>
+              <td>BTS SIO 2</td>
+              <td><span class="badge badge-success">Actif</span></td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Modifier</button></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;">Dr. Hélène Vasseur</td>
+              <td><span class="badge badge-info">Formateur</span></td>
+              <td>LP DAWIN, Master 1 Ingénierie</td>
+              <td><span class="badge badge-success">Actif</span></td>
+              <td style="text-align:right;"><button class="btn btn-secondary btn-sm">Modifier</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>
+

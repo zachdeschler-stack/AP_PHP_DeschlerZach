@@ -1,0 +1,124 @@
+
+<!-- ==========================================================================
+     FICHIER 6 / 11 : 06-etudiant-dashboard.html
+     Tableau de bord Étudiant : devoirs à réaliser, examens et résultats
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord Étudiant - Clarity QCM</title>
+  <link rel="stylesheet" href="clarity-master.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- SECTION 1 : EN-TÊTE ÉTUDIANT -->
+    <header class="app-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">✓</div>
+        <span>Clarity QCM</span>
+      </div>
+      <nav class="nav-links">
+        <a href="06-etudiant-dashboard.html" class="nav-link active">Mes devoirs</a>
+        <a href="#" class="nav-link">Historique & Notes</a>
+      </nav>
+      <div class="header-user-profile">
+        <div class="user-avatar-circle">LB</div>
+        <span style="font-size:0.875rem; font-weight:600;">Lucas Bernard (BTS SIO 2)</span>
+      </div>
+    </header>
+
+    <!-- SECTION 2 : CONTENU DES DEVOIRS EN COURS ET TERMINÉS -->
+    <main class="page-main-container">
+
+      <div style="margin-bottom:2rem;">
+        <h1 style="font-size:1.75rem; font-weight:700;">Mes devoirs & évaluations</h1>
+        <p style="color:var(--color-text-muted);">Consultez vos QCM programmés, respectez les délais et suivez vos notes</p>
+      </div>
+
+      <!-- KPI ÉTUDIANT -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-title">À faire</span>
+          <p class="kpi-value">2 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">QCM en attente</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Terminés</span>
+          <p class="kpi-value">5 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">évaluations</span></p>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-title">Moyenne générale</span>
+          <p class="kpi-value" style="color:var(--color-primary);">15.1 <span style="font-size:1rem; font-weight:500; color:var(--color-text-muted);">/ 20</span></p>
+        </div>
+      </section>
+
+      <!-- TABLEAU DES ÉVALUATIONS -->
+      <section class="card">
+        <div class="filter-tabs" style="margin-bottom:1.5rem;">
+          <button class="filter-tab active">À faire (2)</button>
+          <button class="filter-tab">Terminés (5)</button>
+          <button class="filter-tab">Tous (7)</button>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Titre du QCM & Matière</th>
+              <th>Format</th>
+              <th>Échéance</th>
+              <th>Statut</th>
+              <th style="text-align:right;">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span style="font-weight:600; display:block;">Évaluation SQL & Jointures complexes</span>
+                <span style="font-size:0.75rem; color:var(--color-text-muted);">Base de données</span>
+              </td>
+              <td>20 questions • 35 min</td>
+              <td>15 Mars 2025 (18:00)</td>
+              <td><span class="badge badge-warning">À faire</span></td>
+              <td style="text-align:right;">
+                <a href="07-etudiant-passation.html" class="btn btn-primary btn-sm">Commencer →</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span style="font-weight:600; display:block;">Structures conditionnelles & Boucles avancées</span>
+                <span style="font-size:0.75rem; color:var(--color-text-muted);">Algorithmique</span>
+              </td>
+              <td>15 questions • 25 min</td>
+              <td>18 Mars 2025 (20:00)</td>
+              <td><span class="badge badge-warning">À faire</span></td>
+              <td style="text-align:right;">
+                <a href="07-etudiant-passation.html" class="btn btn-primary btn-sm">Commencer →</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span style="font-weight:600; display:block;">Modèle Relationnel & Normalisation 3NF</span>
+                <span style="font-size:0.75rem; color:var(--color-text-muted);">Base de données</span>
+              </td>
+              <td>25 questions • 40 min</td>
+              <td>28 Fév 2025</td>
+              <td><span class="badge badge-success">Note : 16,5 / 20</span></td>
+              <td style="text-align:right;">
+                <button class="btn btn-secondary btn-sm">Voir résultat</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <span>© 2025 Clarity QCM. Plateforme d'évaluation pédagogique.</span>
+    </footer>
+
+  </div>
+</body>
+</html>
