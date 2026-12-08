@@ -5,8 +5,6 @@
 USE APP_QCM;
 GO
 
--- Jeu de test (a executer une seule fois, sur des tables vides)
-
 INSERT INTO motCle (idMotCle, libelle) VALUES
 ('MC1', 'SQL'),
 ('MC2', 'PHP'),
