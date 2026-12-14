@@ -58,12 +58,11 @@ CREATE TABLE utilisateur(
    nom           VARCHAR(50)  NOT NULL,
    prenom        VARCHAR(50)  NOT NULL,
    email         VARCHAR(100) NOT NULL UNIQUE,
-   mdp           VARCHAR(255) NOT NULL,   -- 255 : assez long pour un mot de passe hache
+   mdp           VARCHAR(255) NOT NULL, 
    PRIMARY KEY(idUtilisateur)
 );
 GO
 
--- 4. Tables dependantes
 CREATE TABLE role(
    idRole        VARCHAR(50),
    role          VARCHAR(50) NOT NULL,
@@ -96,9 +95,9 @@ CREATE TABLE enseignement(
 CREATE TABLE reponsePossible(
    idReponse     VARCHAR(50),
    libelle       VARCHAR(255) NOT NULL,
-   estCorecte    BIT         NOT NULL,   -- 1 = reponse juste
-   estFausse     BIT         NOT NULL,   -- 1 = reponse fausse
-   ordreAttendue TINYINT     NULL,       -- position attendue (questions a ordonner)
+   estCorecte    BIT         NOT NULL,  
+   estFausse     BIT         NOT NULL,  
+   ordreAttendue TINYINT     NULL, 
    idQuestion    VARCHAR(50) NOT NULL,
    PRIMARY KEY(idReponse),
    FOREIGN KEY(idQuestion) REFERENCES question(idQuestion)
@@ -118,8 +117,8 @@ CREATE TABLE QCM(
 
 CREATE TABLE passage(
    idPassage      VARCHAR(50),
-   dateValidation DATE         NULL,     -- vide tant que le passage n'est pas valide
-   note           DECIMAL(5,2) NULL,     -- vide tant que le passage n'est pas note
+   dateValidation DATE         NULL,    
+   note           DECIMAL(5,2) NULL,     
    idUtilisateur  VARCHAR(50)  NOT NULL,
    idQCM          VARCHAR(50)  NOT NULL,
    PRIMARY KEY(idPassage),
@@ -127,8 +126,7 @@ CREATE TABLE passage(
    FOREIGN KEY(idQCM)         REFERENCES QCM(idQCM)
 );
 GO
-
--- 5. Tables d'association
+    
 CREATE TABLE cibler(
    idQCM    VARCHAR(50),
    idMotCle VARCHAR(50),
