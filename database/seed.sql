@@ -1,8 +1,7 @@
 -- =====================================================
--- Donnees de test APP_QCM (SQL Server) - version 2
+-- Donnees de test APP_QCM (SQL Server) 
 -- A lancer APRES creation_APP_QCM.sql (les tables doivent exister)
 -- Re-executable : vide d'abord les tables, puis les remplit
--- ATTENTION : les donnees existantes sont supprimees
 -- =====================================================
 
 USE APP_QCM;
